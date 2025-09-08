@@ -1,0 +1,28 @@
+{
+  "name": "monorepo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "pnpm --parallel run dev",
+    "bo": "pnpm --filter vite dev",
+    "web": "pnpm --filter next dev",
+    "apiweb": "pnpm --filter nest dev",
+    "apibo": "pnpm --filter express dev",
+    "blog": "pnpm --filter prisma dev",
+    "mobile": "pnpm --filter expo dev",
+    "native": "pnpm --filter nativeapp dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.0",
+  "dependencies": {
+    "express": "^5.1.0",
+    "ts-node": "^10.9.2"
+  },
+  "devDependencies": {
+    "@react-native-community/cli": "^20.0.1",
+    "@types/express": "^5.0.3"
+  }
+}

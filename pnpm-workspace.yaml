@@ -1,0 +1,17 @@
+packages:
+  - vite
+  - next
+  - nest
+  - express
+  - prisma
+  - mobile
+  - components
+  - services
+  - utils
+  - types
+  - hooks
+  - styles
+  - assets
+  - config
+
+nodeLinker: hoisted
