@@ -78,17 +78,6 @@ dist/
 .next/
 out/
 
-# Nuxt.js
-.nuxt/
-
-# Gatsby files
-.cache/
-public
-
-# Storybook build outputs
-.out
-.storybook-out
-
 # Temporary folders
 tmp/
 temp/
